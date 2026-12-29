@@ -1,0 +1,13 @@
+entrepot_id,nom,ville,type,surface_m2
+EN01,Entrepôt Casablanca,Casablanca,hub,19053
+EN02,Entrepôt Rabat,Rabat,hub,17625
+EN03,Entrepôt Marrakech,Marrakech,hub,21068
+EN04,Entrepôt Fès,Fès,regional,7862
+EN05,Entrepôt Tanger,Tanger,regional,8690
+EN06,Entrepôt Agadir,Agadir,regional,8902
+EN07,Entrepôt Oujda,Oujda,regional,8422
+EN08,Entrepôt Kénitra,Kénitra,regional,9783
+EN09,Entrepôt Meknès,Meknès,local,3711
+EN10,Entrepôt Tétouan,Tétouan,local,3778
+EN11,Entrepôt Laâyoune,Laâyoune,local,3851
+EN12,Entrepôt Safi,Safi,local,3484
